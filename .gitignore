@@ -1,0 +1,15 @@
+# Local support records may contain customer/user data. Track only the guide.
+records/*
+!records/README.md
+
+# Local overrides / secrets / editor noise
+*.local.md
+.env
+.env.*
+Thumbs.db
+.DS_Store
+Desktop.ini
+__pycache__/
+*.pyc
+.pytest_cache/
+knowledge/km
