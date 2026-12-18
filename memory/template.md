@@ -9,7 +9,7 @@ aliases: ["<相似问法/关键词1>", "<关键词2>"]
 scope: "<适用版本、配置条件、插件类型等；不确定处明确写待确认>"
 not_applicable: "<明确不适用的情况；没有则写暂未发现额外限制>"
 last_confirmed: YYYY-MM-DD
-confirmation: "<实际发送 / 支持人员确认答复正确 / 明确要求记住；仅事实>"
+confirmation: "<默认采用（支持人员未提出问题；如指出问题会修正）/ 支持人员确认答复正确 / 指出问题后修订；仅写事实>"
 km_links: []
 source_record: "<可选：records/... 本地记录，仅内部追溯>"
 ---
